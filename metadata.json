@@ -1,0 +1,5 @@
+{
+  "name": "Copy of PyGenius IDE",
+  "description": "A browser-based Python IDE powered by WebAssembly (Pyodide) and Google Gemini. Write, execute, and debug Python code directly in your browser with AI assistance.",
+  "requestFramePermissions": []
+}
